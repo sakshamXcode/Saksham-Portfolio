@@ -6,6 +6,22 @@
 
 It is here as a step on the way. What I make today is at **[sakshamxcode.github.io](https://sakshamxcode.github.io)**.
 
+## How it works
+
+Real 3D models, drawn by the browser.
+
+<a href=".github/flow.svg"><picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Portfolio in 3D works: Open the page, then Load the models, then Draw them, then Turn and scroll, then Write to me"></picture></a>
+
+<details><summary>The same steps in words, with the files that do them</summary>
+
+1. **Open the page.** <sub>you</sub> [`App.jsx`](src/App.jsx)
+2. **Load the models.** A computer and an earth, glTF. <sub>Files</sub> [`Computers.jsx`](src/components/canvas/Computers.jsx)
+3. **Draw them.** Three.js through React Three Fiber. <sub>screen</sub> [`Computers.jsx`](src/components/canvas/Computers.jsx)
+4. **Turn and scroll.** You move the model, Framer Motion the rest. <sub>you</sub> [`SectionWrapper.jsx`](src/hoc/SectionWrapper.jsx)
+5. **Write to me.** EmailJS sends the form. <sub>server</sub> [`Contact.jsx`](src/components/Contact.jsx)
+
+</details>
+
 ## Built with
 
 React, Three.js through React Three Fiber, Framer Motion, Tailwind CSS and EmailJS.
