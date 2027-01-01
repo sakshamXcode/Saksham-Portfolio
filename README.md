@@ -6,11 +6,19 @@
 
 It is here as a step on the way. What I make today is at **[sakshamxcode.github.io](https://sakshamxcode.github.io)**.
 
+## See it at work
+
+<picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset=".github/film-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset=".github/film-still.webp"><source media="(max-width: 600px)" srcset=".github/film-phone.webp"><img src=".github/film.webp" width="100%" alt="Portfolio in 3D. What: My earlier portfolio: a computer and an earth as real 3D models, drawn by your browser. Why: A photo of a computer is flat. This one you can grab and turn. How: 1. The page opens with a computer. A real 3D model, drawn by your graphics card, not a photo. 2. Grab it and turn it. Three.js draws it again for every step of your hand. 3. Scroll, and every part moves in. Projects with their code, one card each. 4. Write me, next to a turning earth. The form arrives as an email. No server of my own is needed."></picture>
+
+## Who it is for
+
+<picture><source media="(max-width: 600px)" srcset=".github/use-phone.svg"><img src=".github/use.svg" width="100%" alt="Who it is for. Somebody who wants to start with 3D and needs a page that already works. A visitor who wants to play for a moment. A React developer who wants to see Three.js inside normal components."></picture>
+
 ## How it works
 
 Real 3D models, drawn by the browser.
 
-<a href=".github/flow.svg"><picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Portfolio in 3D works: Open the page, then Load the models, then Draw them, then Turn and scroll, then Write to me"></picture></a>
+<picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Portfolio in 3D works: Open the page, then Load the models, then Draw them, then Turn and scroll, then Write to me. One example, A visitor grabs the computer: 1. The page opens. 2. The model of the computer is loaded, with all its parts. 3. Your graphics card draws it, many times a second. 4. You pull to the left, and it turns to the left. 5. At the end you write a message. It arrives as an email."></picture>
 
 <details><summary>The same steps in words, with the files that do them</summary>
 
